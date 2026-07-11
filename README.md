@@ -1,9 +1,8 @@
 # Berylline Tray Case
 
-> ⚠️ **UNTESTED.** This case has not been printed or test-fitted against a physical
-> PCB. All dimensions are derived from `berylline.kicad_pcb`, but no part of it has
-> been verified in the real world. **Dry-fit a test print before committing to a full
-> run.** See [Before you print](#before-you-print).
+> ⚠️ **NOTE** I have had this case printed in resin at [JLC3DP](https://jlc3dp.com).
+> It is not truly friction fit and I have secured case to PCB using double sided tape.
+> It would be trivial to update it to be friction fit, but as I am happy with it as is, I am unlikely to try to make this adjustment.
 
 A minimal 3D-printable tray case for the [Berylline](https://github.com/jcmkk3/trochilidae)
 keyboard (ergogen, `choc_spaced` preset). The PCB drops into the tray from above;
