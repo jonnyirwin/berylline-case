@@ -15,6 +15,13 @@ foot holes to keep the overall height to a minimum.
 *OpenSCAD preview (left hand): the bottom plate showing the switch, MCU, power-header,
 and bumper-foot cutouts.*
 
+## Printed Case
+
+![Resin printed case - front view](IMG_4723.jpg)
+![Resin printed case - alternate view](IMG_4724.jpg)
+
+*Berylline case printed in resin at [JLC3DP](https://jlc3dp.com).*
+
 ## Files
 
 | File | Description |
